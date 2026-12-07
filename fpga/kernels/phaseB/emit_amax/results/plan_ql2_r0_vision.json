@@ -1,0 +1,2322 @@
+{
+ "ql": 2,
+ "recip": 0,
+ "ddr_GBs": 14.0,
+ "fused_sites": [
+  {
+   "index": 3,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 10,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 18,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 25,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 33,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 40,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 48,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 55,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 63,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 70,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 78,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 85,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 93,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 100,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 108,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 115,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 123,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 130,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 138,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 145,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 153,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 160,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 168,
+   "note": "vision:q",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:qkv"
+   ],
+   "consumer": "vision:qk",
+   "parts": 1,
+   "split": 2,
+   "sg": 2
+  },
+  {
+   "index": 175,
+   "note": "vision:o.in",
+   "K": 768,
+   "N": 512,
+   "producers": [
+    "vision:pv0",
+    "vision:pv1"
+   ],
+   "consumer": "vision:o",
+   "parts": 12
+  },
+  {
+   "index": 186,
+   "note": "connector:conn.in",
+   "K": 12288,
+   "N": 32,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 200,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 215,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 229,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 244,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 258,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 273,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 287,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 302,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 316,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 331,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 345,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 360,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 374,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 389,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 403,
+   "note": "lm:o.in",
+   "K": 960,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 412,
+   "note": "cross_kv:k.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 414,
+   "note": "cross_kv:v.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 418,
+   "note": "cross_kv:k.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 420,
+   "note": "cross_kv:v.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 424,
+   "note": "cross_kv:k.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 426,
+   "note": "cross_kv:v.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 430,
+   "note": "cross_kv:k.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 432,
+   "note": "cross_kv:v.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 436,
+   "note": "cross_kv:k.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 438,
+   "note": "cross_kv:v.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 442,
+   "note": "cross_kv:k.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 444,
+   "note": "cross_kv:v.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 448,
+   "note": "cross_kv:k.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 450,
+   "note": "cross_kv:v.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 454,
+   "note": "cross_kv:k.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 456,
+   "note": "cross_kv:v.in",
+   "K": 320,
+   "N": 45,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 460,
+   "note": "steps:x_t",
+   "K": 32,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 462,
+   "note": "steps:a_emb",
+   "K": 720,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 475,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 487,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 502,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 514,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 529,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 541,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 556,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 568,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 583,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 595,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 610,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 622,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 637,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 649,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 664,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 676,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 684,
+   "note": "steps:x_t",
+   "K": 32,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 686,
+   "note": "steps:a_emb",
+   "K": 720,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 699,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 711,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 726,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 738,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 753,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 765,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 780,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 792,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 807,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 819,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 834,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 846,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 861,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 873,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 888,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 900,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 908,
+   "note": "steps:x_t",
+   "K": 32,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 910,
+   "note": "steps:a_emb",
+   "K": 720,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 923,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 935,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 950,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 962,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 977,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 989,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1004,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1016,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1031,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1043,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1058,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1070,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1085,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1097,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1112,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1124,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1132,
+   "note": "steps:x_t",
+   "K": 32,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1134,
+   "note": "steps:a_emb",
+   "K": 720,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1147,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1159,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1174,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1186,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1201,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1213,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1228,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1240,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1255,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1267,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1282,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1294,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1309,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1321,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1336,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1348,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1356,
+   "note": "steps:x_t",
+   "K": 32,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1358,
+   "note": "steps:a_emb",
+   "K": 720,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1371,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1383,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1398,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1410,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1425,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1437,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1452,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1464,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1479,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1491,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1506,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1518,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1533,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1545,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1560,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1572,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1580,
+   "note": "steps:x_t",
+   "K": 32,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1582,
+   "note": "steps:a_emb",
+   "K": 720,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1595,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1607,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1622,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1634,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1649,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1661,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1676,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1688,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1703,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1715,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1730,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1742,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1757,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1769,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1784,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1796,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1804,
+   "note": "steps:x_t",
+   "K": 32,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1806,
+   "note": "steps:a_emb",
+   "K": 720,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1819,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1831,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1846,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1858,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1873,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1885,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1900,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1912,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1927,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1939,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1954,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1966,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1981,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 1993,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2008,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2020,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2028,
+   "note": "steps:x_t",
+   "K": 32,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2030,
+   "note": "steps:a_emb",
+   "K": 720,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2043,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2055,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2070,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2082,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2097,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2109,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2124,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2136,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2151,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2163,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2178,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2190,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2205,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2217,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2232,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2244,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2252,
+   "note": "steps:x_t",
+   "K": 32,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2254,
+   "note": "steps:a_emb",
+   "K": 720,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2267,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2279,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2294,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2306,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2321,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2333,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2348,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2360,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2375,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2387,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2402,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2414,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2429,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2441,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2456,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2468,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2476,
+   "note": "steps:x_t",
+   "K": 32,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2478,
+   "note": "steps:a_emb",
+   "K": 720,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2491,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2503,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2518,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2530,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2545,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2557,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2572,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2584,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2599,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2611,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2626,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2638,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2653,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2665,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2680,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  },
+  {
+   "index": 2692,
+   "note": "steps:o.in",
+   "K": 960,
+   "N": 50,
+   "fused": false,
+   "why": "not selected (--only)"
+  }
+ ],
+ "runs": [
+  {
+   "mhz": 214.2857,
+   "before": {
+    "mhz": 214.2857,
+    "records": 2701,
+    "clocks": 181026070.73855087,
+    "F_s": 0.8447883864324632,
+    "ddr_GB": 4.365136356,
+    "by_op": {
+     "GEMM": {
+      "cmds": 810,
+      "ms": 569.522659414748,
+      "GB": 3.12510304
+     },
+     "NORM": {
+      "cmds": 386,
+      "ms": 28.44410056294004,
+      "GB": 0.139204764
+     },
+     "QUANT_X": {
+      "cmds": 236,
+      "ms": 23.374158891610595,
+      "GB": 0.11452286
+     },
+     "QUANT_W": {
+      "cmds": 27,
+      "ms": 6.007718900514593,
+      "GB": 0.030104064
+     },
+     "QUANT_WT": {
+      "cmds": 115,
+      "ms": 15.564361037624069,
+      "GB": 0.0642944
+     },
+     "GEMM.attn": {
+      "cmds": 466,
+      "ms": 83.11630687442046,
+      "GB": 0.341372928
+     },
+     "SOFTMAX": {
+      "cmds": 187,
+      "ms": 39.90353999356933,
+      "GB": 0.189278208
+     },
+     "GELU": {
+      "cmds": 12,
+      "ms": 22.1652494776833,
+      "GB": 0.113270784
+     },
+     "COPY": {
+      "cmds": 5,
+      "ms": 0.4958613663907578,
+      "GB": 0.003237888
+     },
+     "ROPE": {
+      "cmds": 271,
+      "ms": 12.871800358120025,
+      "GB": 0.06143072
+     },
+     "SILU_MUL": {
+      "cmds": 185,
+      "ms": 43.32225622148375,
+      "GB": 0.1833167
+     },
+     "END": {
+      "cmds": 1,
+      "ms": 0.0003733333582222239,
+      "GB": 0.0
+     }
+    }
+   },
+   "after": {
+    "mhz": 214.2857,
+    "records": 2689,
+    "clocks": 179336662.73855087,
+    "F_s": 0.8369044819068696,
+    "ddr_GB": 4.328837604,
+    "by_op": {
+     "GEMM": {
+      "cmds": 810,
+      "ms": 570.6874594924013,
+      "GB": 3.135719872
+     },
+     "NORM": {
+      "cmds": 386,
+      "ms": 28.44410056294004,
+      "GB": 0.139204764
+     },
+     "QUANT_W": {
+      "cmds": 27,
+      "ms": 6.007718900514593,
+      "GB": 0.030104064
+     },
+     "QUANT_WT": {
+      "cmds": 115,
+      "ms": 15.564361037624069,
+      "GB": 0.0642944
+     },
+     "GEMM.attn": {
+      "cmds": 478,
+      "ms": 85.36795502453033,
+      "GB": 0.351399936
+     },
+     "SOFTMAX": {
+      "cmds": 187,
+      "ms": 39.90353999356933,
+      "GB": 0.189278208
+     },
+     "GELU": {
+      "cmds": 12,
+      "ms": 22.1652494776833,
+      "GB": 0.113270784
+     },
+     "COPY": {
+      "cmds": 5,
+      "ms": 0.4958613663907578,
+      "GB": 0.003237888
+     },
+     "QUANT_X": {
+      "cmds": 212,
+      "ms": 12.073806138253744,
+      "GB": 0.057580268
+     },
+     "ROPE": {
+      "cmds": 271,
+      "ms": 12.871800358120025,
+      "GB": 0.06143072
+     },
+     "SILU_MUL": {
+      "cmds": 185,
+      "ms": 43.32225622148375,
+      "GB": 0.1833167
+     },
+     "END": {
+      "cmds": 1,
+      "ms": 0.0003733333582222239,
+      "GB": 0.0
+     }
+    }
+   },
+   "saved_clocks": 1689408.0,
+   "saved_ms": 7.883904525593621,
+   "saved_GB": 0.036298751999999546,
+   "T_before": 0.9047883864324633,
+   "T_after": 0.8969044819068697,
+   "margin1_before": -0.1761767728649266,
+   "margin1_after": -0.16040896381373937,
+   "margin2_before": -0.11627677286492655,
+   "margin2_after": -0.1005089638137393
+  },
+  {
+   "mhz": 250.0,
+   "before": {
+    "mhz": 250.0,
+    "records": 2701,
+    "clocks": 181087197.28571427,
+    "F_s": 0.724348789142857,
+    "ddr_GB": 4.365136356,
+    "by_op": {
+     "GEMM": {
+      "cmds": 810,
+      "ms": 488.40675314285716,
+      "GB": 3.12510304
+     },
+     "NORM": {
+      "cmds": 386,
+      "ms": 24.380656,
+      "GB": 0.139204764
+     },
+     "QUANT_X": {
+      "cmds": 236,
+      "ms": 20.034992,
+      "GB": 0.11452286
+     },
+     "QUANT_W": {
+      "cmds": 27,
+      "ms": 5.1494729999999995,
+      "GB": 0.030104064
+     },
+     "QUANT_WT": {
+      "cmds": 115,
+      "ms": 13.340879999999999,
+      "GB": 0.0642944
+     },
+     "GEMM.attn": {
+      "cmds": 466,
+      "ms": 71.242544,
+      "GB": 0.341372928
+     },
+     "SOFTMAX": {
+      "cmds": 187,
+      "ms": 34.203032,
+      "GB": 0.189278208
+     },
+     "GELU": {
+      "cmds": 12,
+      "ms": 18.998784,
+      "GB": 0.113270784
+     },
+     "COPY": {
+      "cmds": 5,
+      "ms": 0.42502399999999996,
+      "GB": 0.003237888
+     },
+     "ROPE": {
+      "cmds": 271,
+      "ms": 11.032971,
+      "GB": 0.06143072
+     },
+     "SILU_MUL": {
+      "cmds": 185,
+      "ms": 37.133359999999996,
+      "GB": 0.1833167
+     },
+     "END": {
+      "cmds": 1,
+      "ms": 0.00031999999999999997,
+      "GB": 0.0
+     }
+    }
+   },
+   "after": {
+    "mhz": 250.0,
+    "records": 2689,
+    "clocks": 179397789.28571427,
+    "F_s": 0.717591157142857,
+    "ddr_GB": 4.328837604,
+    "by_op": {
+     "GEMM": {
+      "cmds": 810,
+      "ms": 489.40515314285716,
+      "GB": 3.135719872
+     },
+     "NORM": {
+      "cmds": 386,
+      "ms": 24.380656,
+      "GB": 0.139204764
+     },
+     "QUANT_W": {
+      "cmds": 27,
+      "ms": 5.1494729999999995,
+      "GB": 0.030104064
+     },
+     "QUANT_WT": {
+      "cmds": 115,
+      "ms": 13.340879999999999,
+      "GB": 0.0642944
+     },
+     "GEMM.attn": {
+      "cmds": 478,
+      "ms": 73.172528,
+      "GB": 0.351399936
+     },
+     "SOFTMAX": {
+      "cmds": 187,
+      "ms": 34.203032,
+      "GB": 0.189278208
+     },
+     "GELU": {
+      "cmds": 12,
+      "ms": 18.998784,
+      "GB": 0.113270784
+     },
+     "COPY": {
+      "cmds": 5,
+      "ms": 0.42502399999999996,
+      "GB": 0.003237888
+     },
+     "QUANT_X": {
+      "cmds": 212,
+      "ms": 10.348976,
+      "GB": 0.057580268
+     },
+     "ROPE": {
+      "cmds": 271,
+      "ms": 11.032971,
+      "GB": 0.06143072
+     },
+     "SILU_MUL": {
+      "cmds": 185,
+      "ms": 37.133359999999996,
+      "GB": 0.1833167
+     },
+     "END": {
+      "cmds": 1,
+      "ms": 0.00031999999999999997,
+      "GB": 0.0
+     }
+    }
+   },
+   "saved_clocks": 1689408.0,
+   "saved_ms": 6.757632000000013,
+   "saved_GB": 0.036298751999999546,
+   "T_before": 0.7843487891428571,
+   "T_after": 0.7775911571428571,
+   "margin1_before": 0.06470242171428575,
+   "margin1_after": 0.07821768571428578,
+   "margin2_before": 0.12460242171428582,
+   "margin2_after": 0.13811768571428584
+  }
+ ],
+ "per_site": {
+  "vision Q": {
+   "n": 12,
+   "quant_ms": 5.6501763766784245,
+   "quant_MB": 28.606464000000003,
+   "gemm_ms": 2.2301441486762767,
+   "gemm_MB": 10.616832
+  },
+  "vision o.in": {
+   "n": 12,
+   "quant_ms": 5.6501763766784245,
+   "quant_MB": 28.33612799999999,
+   "gemm_ms": 1.1863040790869386,
+   "gemm_MB": 10.027008
+  }
+ },
+ "gemm_delta_ms": 3.4164482277632153
+}

@@ -10,3 +10,8 @@ logs/
 hls/build/
 *.jou
 *.log
+*.bit
+*.dcp
+*.pyc
+*.xsa
+fpga/hls/build/

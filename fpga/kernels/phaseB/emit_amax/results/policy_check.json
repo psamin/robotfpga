@@ -1,0 +1,180 @@
+{
+ "ckpt": "C:\\Users\\athit\\robotfpga\\build\\ckpt\\smolvla-12392\\smolvla-so101_medicine_bottle_pickplace-12392-native",
+ "gate": 0.05,
+ "frames": [
+  {
+   "frame": 0,
+   "fp32": {
+    "max_abs_err": 4.708766937255859e-06,
+    "mean_abs_err": 2.3702780538314983e-07,
+    "max_abs_err_deg": 0.00013787327043246478,
+    "seconds": 1.3
+   },
+   "c_full": {
+    "max_abs_err": 0.0012905597686767578,
+    "mean_abs_err": 7.526077388320118e-05,
+    "max_abs_err_deg": 0.037787746638059616,
+    "seconds": 23.1
+   },
+   "c_full_amax": {
+    "max_abs_err": 0.0012905597686767578,
+    "mean_abs_err": 7.526077388320118e-05,
+    "max_abs_err_deg": 0.037787746638059616,
+    "seconds": 22.9
+   },
+   "amax_bitwise_equal_c_full": true,
+   "amax_max_abs_vs_c_full": 0.0
+  },
+  {
+   "frame": 3563,
+   "fp32": {
+    "max_abs_err": 3.5762786865234375e-07,
+    "mean_abs_err": 1.0428329488831878e-07,
+    "max_abs_err_deg": 1.4388273484655656e-05,
+    "seconds": 1.6
+   },
+   "c_full": {
+    "max_abs_err": 0.00015270709991455078,
+    "mean_abs_err": 4.293742313166149e-05,
+    "max_abs_err_deg": 0.006833468563854694,
+    "seconds": 18.6
+   },
+   "c_full_amax": {
+    "max_abs_err": 0.00015270709991455078,
+    "mean_abs_err": 4.293742313166149e-05,
+    "max_abs_err_deg": 0.006833468563854694,
+    "seconds": 19.4
+   },
+   "amax_bitwise_equal_c_full": true,
+   "amax_max_abs_vs_c_full": 0.0
+  },
+  {
+   "frame": 7489,
+   "fp32": {
+    "max_abs_err": 2.980232238769531e-07,
+    "mean_abs_err": 8.29497963650283e-08,
+    "max_abs_err_deg": 1.5098250514711253e-05,
+    "seconds": 1.2
+   },
+   "c_full": {
+    "max_abs_err": 0.00015801191329956055,
+    "mean_abs_err": 3.724058478837833e-05,
+    "max_abs_err_deg": 0.0027103202883154154,
+    "seconds": 15.3
+   },
+   "c_full_amax": {
+    "max_abs_err": 0.00015801191329956055,
+    "mean_abs_err": 3.724058478837833e-05,
+    "max_abs_err_deg": 0.0027103202883154154,
+    "seconds": 17.7
+   },
+   "amax_bitwise_equal_c_full": true,
+   "amax_max_abs_vs_c_full": 0.0
+  }
+ ],
+ "fused_calls": {
+  "vision Q": {
+   "calls": 72,
+   "rows": 221184,
+   "values": 14155776,
+   "parts": 2,
+   "q_mismatch": 0,
+   "s_mismatch": 0
+  },
+  "encoder out_proj": {
+   "calls": 72,
+   "rows": 18432,
+   "values": 14155776,
+   "parts": 12,
+   "q_mismatch": 0,
+   "s_mismatch": 0
+  },
+  "text_model o_proj": {
+   "calls": 48,
+   "rows": 3888,
+   "values": 3732480,
+   "parts": 15,
+   "q_mismatch": 0,
+   "s_mismatch": 0
+  },
+  "action_in_proj action_in_proj": {
+   "calls": 30,
+   "rows": 1500,
+   "values": 48000,
+   "parts": 1,
+   "q_mismatch": 0,
+   "s_mismatch": 0
+  },
+  "lm_expert o_proj": {
+   "calls": 480,
+   "rows": 24000,
+   "values": 23040000,
+   "parts": 15,
+   "q_mismatch": 0,
+   "s_mismatch": 0
+  },
+  "lm_expert v_proj": {
+   "calls": 240,
+   "rows": 19440,
+   "values": 6220800,
+   "parts": 1,
+   "q_mismatch": 0,
+   "s_mismatch": 0
+  }
+ },
+ "dumped": [
+  "model.action_in_proj",
+  "model.vlm_with_expert.lm_expert.layers.0.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.1.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.1.self_attn.v_proj",
+  "model.vlm_with_expert.lm_expert.layers.10.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.11.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.11.self_attn.v_proj",
+  "model.vlm_with_expert.lm_expert.layers.12.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.13.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.13.self_attn.v_proj",
+  "model.vlm_with_expert.lm_expert.layers.14.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.15.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.15.self_attn.v_proj",
+  "model.vlm_with_expert.lm_expert.layers.2.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.3.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.3.self_attn.v_proj",
+  "model.vlm_with_expert.lm_expert.layers.4.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.5.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.5.self_attn.v_proj",
+  "model.vlm_with_expert.lm_expert.layers.6.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.7.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.7.self_attn.v_proj",
+  "model.vlm_with_expert.lm_expert.layers.8.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.9.self_attn.o_proj",
+  "model.vlm_with_expert.lm_expert.layers.9.self_attn.v_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.0.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.1.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.10.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.11.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.12.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.13.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.14.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.15.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.2.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.3.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.4.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.5.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.6.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.7.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.8.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.text_model.layers.9.self_attn.o_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.0.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.1.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.10.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.11.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.2.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.3.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.4.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.5.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.6.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.7.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.8.self_attn.out_proj",
+  "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.9.self_attn.out_proj"
+ ]
+}

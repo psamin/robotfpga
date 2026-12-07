@@ -5,3 +5,6 @@
 *.pt binary
 *.stl binary
 *.bit binary
+*.png binary
+*.jpg binary
+*.gif binary

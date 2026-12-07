@@ -1,0 +1,84 @@
+{
+  "c_function_name": "fstream16_mac_pair",
+  "rtl_top_module_name": "fstream16_mac_pair",
+  "c_files": [
+    {
+      "c_file": "mac_pair.cpp",
+      "cflag": "-DAP_INT_MAX_W=2048"
+    }
+  ],
+  "rtl_files": [
+    "mac_pair.v"
+  ],
+  "c_parameters": [
+    {
+      "c_name": "w_lo",
+      "c_port_direction": "in",
+      "rtl_ports": {
+        "data_read_in": "w_lo"
+      }
+    },
+    {
+      "c_name": "w_hi",
+      "c_port_direction": "in",
+      "rtl_ports": {
+        "data_read_in": "w_hi"
+      }
+    },
+    {
+      "c_name": "x_in",
+      "c_port_direction": "in",
+      "rtl_ports": {
+        "data_read_in": "x_in"
+      }
+    },
+    {
+      "c_name": "clr",
+      "c_port_direction": "in",
+      "rtl_ports": {
+        "data_read_in": "clr"
+      }
+    },
+    {
+      "c_name": "cap_in",
+      "c_port_direction": "in",
+      "rtl_ports": {
+        "data_read_in": "cap_in"
+      }
+    },
+    {
+      "c_name": "sh_in",
+      "c_port_direction": "in",
+      "rtl_ports": {
+        "data_read_in": "sh_in"
+      }
+    }
+  ],
+  "c_return": {
+    "c_port_direction": "out",
+    "rtl_ports": {
+      "data_write_out": "ap_return"
+    }
+  },
+  "rtl_common_signal": {
+    "module_clock": "ap_clk",
+    "module_reset": "ap_rst",
+    "module_clock_enable": "ap_ce",
+    "ap_ctrl_chain_protocol_idle": "",
+    "ap_ctrl_chain_protocol_start": "",
+    "ap_ctrl_chain_protocol_ready": "",
+    "ap_ctrl_chain_protocol_done": "",
+    "ap_ctrl_chain_protocol_continue": ""
+  },
+  "rtl_performance": {
+    "latency": "0",
+    "II": "1"
+  },
+  "rtl_resource_usage": {
+    "FF": "2852",
+    "LUT": "2752",
+    "BRAM": "0",
+    "URAM": "0",
+    "DSP": "64"
+  }
+}

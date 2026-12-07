@@ -1,0 +1,44 @@
+| clock | engine items | records | F contract | F fused | saved | T fused | margin 1 in flight | margin 2 in flight | DDR GB saved |
+|---|---|---|---|---|---|---|---|---|---|
+| 300.0 MHz | per-item runs | 2701 -> 2514 | 0.5890 s | 0.5697 s | 19.3 ms | 0.6297 s | +0.3740 s (was +0.3353) | +0.4339 s (was +0.3952) | 0.249 |
+| 300.0 MHz | E-7 (200 clk/item) | 2701 -> 2514 | 0.5841 s | 0.5591 s | 25.1 ms | 0.6191 s | +0.3953 s (was +0.3451) | +0.4552 s (was +0.4050) | 0.249 |
+| 250.0 MHz | per-item runs | 2701 -> 2514 | 0.7064 s | 0.6832 s | 23.2 ms | 0.7432 s | +0.1469 s (was +0.1005) | +0.2068 s (was +0.1604) | 0.249 |
+| 250.0 MHz | E-7 (200 clk/item) | 2701 -> 2514 | 0.7006 s | 0.6705 s | 30.1 ms | 0.7305 s | +0.1725 s (was +0.1123) | +0.2324 s (was +0.1722) | 0.249 |
+| 214.3 MHz | per-item runs | 2701 -> 2514 | 0.8239 s | 0.7968 s | 27.1 ms | 0.8568 s | -0.0802 s (was -0.1344) | -0.0203 s (was -0.0745) | 0.249 |
+| 214.3 MHz | E-7 (200 clk/item) | 2701 -> 2514 | 0.8170 s | 0.7819 s | 35.1 ms | 0.8419 s | -0.0505 s (was -0.1207) | +0.0094 s (was -0.0608) | 0.249 |
+| 200.0 MHz | per-item runs | 2701 -> 2514 | 0.8827 s | 0.8537 s | 29.0 ms | 0.9137 s | -0.1940 s (was -0.2521) | -0.1341 s (was -0.1922) | 0.249 |
+| 200.0 MHz | E-7 (200 clk/item) | 2701 -> 2514 | 0.8754 s | 0.8378 s | 37.6 ms | 0.8978 s | -0.1621 s (was -0.2374) | -0.1022 s (was -0.1775) | 0.249 |
+| 187.5 MHz | per-item runs | 2701 -> 2514 | 0.9416 s | 0.9106 s | 31.0 ms | 0.9706 s | -0.3079 s (was -0.3698) | -0.2480 s (was -0.3099) | 0.249 |
+| 187.5 MHz | E-7 (200 clk/item) | 2701 -> 2514 | 0.9337 s | 0.8936 s | 40.1 ms | 0.9536 s | -0.2738 s (was -0.3541) | -0.2139 s (was -0.2942) | 0.249 |
+
+8-lane variant (not built), fused F:
+  250.0 MHz per-item: F 0.6639 s vs 4 lanes 0.6832 s (19.3 ms more saved)
+  250.0 MHz E-7: F 0.6541 s vs 4 lanes 0.6705 s (16.3 ms more saved)
+  214.3 MHz per-item: F 0.7743 s vs 4 lanes 0.7968 s (22.5 ms more saved)
+  214.3 MHz E-7: F 0.7629 s vs 4 lanes 0.7819 s (19.0 ms more saved)
+
+214.3MHz_noE7: attention records the fusion touches
+| site | contract records | contract ms | contract MB | fused records | fused ms | fused MB |
+|---|---|---|---|---|---|---|
+| vision | 24 | 46.79 | 207.6 | 12 | 29.88 | 57.5 |
+| lm | 30 | 2.36 | 8.9 | 15 | 1.74 | 3.5 |
+| steps (self + cross) | 320 | 35.47 | 145.6 | 160 | 25.92 | 51.9 |
+| total | | 84.62 | 362.1 | | 57.54 | 112.9 |
+
+214.3MHz_E7: attention records the fusion touches
+| site | contract records | contract ms | contract MB | fused records | fused ms | fused MB |
+|---|---|---|---|---|---|---|
+| vision | 24 | 45.95 | 207.6 | 12 | 23.60 | 57.5 |
+| lm | 30 | 2.18 | 8.9 | 15 | 1.45 | 3.5 |
+| steps (self + cross) | 320 | 33.53 | 145.6 | 160 | 21.50 | 51.9 |
+| total | | 81.66 | 362.1 | | 46.55 | 112.9 |
+
+250.0MHz_noE7: attention records the fusion touches
+| site | contract records | contract ms | contract MB | fused records | fused ms | fused MB |
+|---|---|---|---|---|---|---|
+| vision | 24 | 40.10 | 207.6 | 12 | 25.61 | 57.5 |
+| lm | 30 | 2.03 | 8.9 | 15 | 1.49 | 3.5 |
+| steps (self + cross) | 320 | 30.40 | 145.6 | 160 | 22.21 | 51.9 |
+| total | | 72.53 | 362.1 | | 49.32 | 112.9 |
+
+wrote C:\Users\athit\robotfpga\fpga\kernels\phaseB\qk_softmax\results\time.json

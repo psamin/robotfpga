@@ -1,0 +1,8 @@
+C:\Users\athit\robotfpga\fpga\kernels\quantize\build\chunk_hi.bin: 383 commands of this unit, 250 MHz
+| op | commands | M values | ms at L = 0 / 64 / 128 |
+|---|---|---|---|
+| QUANT_X | 236 | 18.76 | 19.40 / 19.46 / 19.52 |
+| QUANT_W | 27 | 4.93 | 4.96 / 4.96 / 4.97 |
+| QUANT_WT | 115 | 6.33 | 12.76 / 12.79 / 12.82 |
+| COPY | 5 | 0.40 | 0.41 / 0.41 / 0.41 |
+| total | 383 | | 37.52 / 37.62 / 37.72 |

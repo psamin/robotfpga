@@ -1,0 +1,20 @@
+# Stand-alone SmolVLA on the KR260 (no laptop, no Ethernet): see fpga/board/standalone.py.
+# Install (root):  cp fpga/board/smolvla-standalone.service /etc/systemd/system/ && systemctl daemon-reload
+#                  && systemctl enable --now smolvla-standalone
+# Off again:       systemctl disable --now smolvla-standalone   (the model server it started keeps running)
+[Unit]
+Description=SmolVLA on KR260: FPGA + model server at boot, one arm run per FWUEN button press
+After=local-fs.target systemd-udevd.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/ubuntu/smolvla
+Environment=XILINX_XRT=/usr BOARD=KR260 VIRTUAL_ENV=/usr/local/share/pynq-venv
+Environment=PATH=/usr/local/share/pynq-venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+ExecStart=/usr/bin/python3 /home/ubuntu/smolvla/fpga/board/standalone.py
+KillMode=process
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

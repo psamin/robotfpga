@@ -1,0 +1,909 @@
+{
+ "amx_base_p40": {
+  "mods": {
+   "amx_top": {
+    "target_ns": 4.0,
+    "est_ns": 2.92,
+    "BRAM_18K": 0,
+    "DSP": 16,
+    "FF": 16409,
+    "LUT": 17950,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_s": {
+    "target_ns": 4.0,
+    "est_ns": 2.92,
+    "BRAM_18K": 0,
+    "DSP": 8,
+    "FF": 7341,
+    "LUT": 7424,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_load_xs": {
+    "target_ns": 4.0,
+    "est_ns": 2.92,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 638,
+    "LUT": 1413,
+    "URAM": 0
+   },
+   "store_ap_uint_128_s": {
+    "target_ns": 4.0,
+    "est_ns": 2.92,
+    "BRAM_18K": 0,
+    "DSP": 8,
+    "FF": 3246,
+    "LUT": 2513,
+    "URAM": 0
+   },
+   "store_ap_uint_128_Pipeline_store_y": {
+    "target_ns": 4.0,
+    "est_ns": 2.92,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 1323,
+    "LUT": 1365,
+    "URAM": 0
+   }
+  },
+  "loops": [
+   {
+    "loop": "fetch",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "stok0",
+    "target": 1,
+    "II": 1,
+    "depth": 3
+   },
+   {
+    "loop": "load_x0",
+    "target": 8,
+    "II": 8,
+    "depth": 19
+   },
+   {
+    "loop": "load_srow",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "load_bias",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "stok_t",
+    "target": 1,
+    "II": 1,
+    "depth": 11
+   },
+   {
+    "loop": "load_dr",
+    "target": 8,
+    "II": 8,
+    "depth": 18
+   },
+   {
+    "loop": "load_xs",
+    "target": 8,
+    "II": 8,
+    "depth": 18
+   },
+   {
+    "loop": "store_y",
+    "target": 8,
+    "II": 8,
+    "depth": 17
+   }
+  ],
+  "fmax_mhz": 342.47
+ },
+ "amx_base_p467": {
+  "mods": {
+   "amx_top": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 16,
+    "FF": 15329,
+    "LUT": 18000,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_s": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 8,
+    "FF": 6841,
+    "LUT": 7507,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_load_xs": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 664,
+    "LUT": 1413,
+    "URAM": 0
+   },
+   "store_ap_uint_128_s": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 8,
+    "FF": 2666,
+    "LUT": 2480,
+    "URAM": 0
+   },
+   "store_ap_uint_128_Pipeline_store_y": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 743,
+    "LUT": 1332,
+    "URAM": 0
+   }
+  },
+  "loops": [
+   {
+    "loop": "fetch",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "stok0",
+    "target": 1,
+    "II": 1,
+    "depth": 3
+   },
+   {
+    "loop": "load_x0",
+    "target": 8,
+    "II": 8,
+    "depth": 19
+   },
+   {
+    "loop": "load_srow",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "load_bias",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "stok_t",
+    "target": 1,
+    "II": 1,
+    "depth": 10
+   },
+   {
+    "loop": "load_dr",
+    "target": 8,
+    "II": 8,
+    "depth": 17
+   },
+   {
+    "loop": "load_xs",
+    "target": 8,
+    "II": 8,
+    "depth": 18
+   },
+   {
+    "loop": "store_y",
+    "target": 8,
+    "II": 8,
+    "depth": 16
+   }
+  ],
+  "fmax_mhz": 293.33
+ },
+ "amx_fused_p40": {
+  "mods": {
+   "amx_top": {
+    "target_ns": 4.0,
+    "est_ns": 3.457,
+    "BRAM_18K": 4,
+    "DSP": 14,
+    "FF": 28851,
+    "LUT": 36528,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_s": {
+    "target_ns": 4.0,
+    "est_ns": 3.241,
+    "BRAM_18K": 4,
+    "DSP": 8,
+    "FF": 18562,
+    "LUT": 23783,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_x": {
+    "target_ns": 4.0,
+    "est_ns": 3.241,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 3671,
+    "LUT": 11549,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_sc": {
+    "target_ns": 4.0,
+    "est_ns": 2.912,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2795,
+    "LUT": 3766,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_am": {
+    "target_ns": 4.0,
+    "est_ns": 2.92,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2629,
+    "LUT": 1086,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_load_xs": {
+    "target_ns": 4.0,
+    "est_ns": 2.92,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 894,
+    "LUT": 1426,
+    "URAM": 0
+   },
+   "store_ap_uint_128_s": {
+    "target_ns": 4.0,
+    "est_ns": 3.457,
+    "BRAM_18K": 0,
+    "DSP": 6,
+    "FF": 4125,
+    "LUT": 4544,
+    "URAM": 0
+   },
+   "store_ap_uint_128_Pipeline_store_y": {
+    "target_ns": 4.0,
+    "est_ns": 3.457,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2092,
+    "LUT": 3238,
+    "URAM": 0
+   }
+  },
+  "loops": [
+   {
+    "loop": "fetch",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "xq_am",
+    "target": 1,
+    "II": 1,
+    "depth": 13
+   },
+   {
+    "loop": "xq_sc",
+    "target": 1,
+    "II": 1,
+    "depth": 22
+   },
+   {
+    "loop": "stok_t",
+    "target": 1,
+    "II": 1,
+    "depth": 10
+   },
+   {
+    "loop": "load_dr",
+    "target": 8,
+    "II": 8,
+    "depth": 18
+   },
+   {
+    "loop": "load_xs",
+    "target": 8,
+    "II": 8,
+    "depth": 18
+   },
+   {
+    "loop": "xq_x",
+    "target": 1,
+    "II": 1,
+    "depth": 22
+   },
+   {
+    "loop": "load_srow",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "load_bias",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "store_y",
+    "target": 1,
+    "II": 1,
+    "depth": 9
+   }
+  ],
+  "fmax_mhz": 289.27
+ },
+ "amx_fused_p467": {
+  "mods": {
+   "amx_top": {
+    "target_ns": 4.67,
+    "est_ns": 3.457,
+    "BRAM_18K": 4,
+    "DSP": 14,
+    "FF": 27652,
+    "LUT": 36503,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_s": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 4,
+    "DSP": 8,
+    "FF": 17413,
+    "LUT": 23790,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_x": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 3526,
+    "LUT": 11549,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_sc": {
+    "target_ns": 4.67,
+    "est_ns": 3.295,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2754,
+    "LUT": 3702,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_am": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2060,
+    "LUT": 1084,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_load_xs": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 920,
+    "LUT": 1426,
+    "URAM": 0
+   },
+   "store_ap_uint_128_s": {
+    "target_ns": 4.67,
+    "est_ns": 3.457,
+    "BRAM_18K": 0,
+    "DSP": 6,
+    "FF": 4075,
+    "LUT": 4512,
+    "URAM": 0
+   },
+   "store_ap_uint_128_Pipeline_store_y": {
+    "target_ns": 4.67,
+    "est_ns": 3.457,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2042,
+    "LUT": 3206,
+    "URAM": 0
+   }
+  },
+  "loops": [
+   {
+    "loop": "fetch",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "xq_am",
+    "target": 1,
+    "II": 1,
+    "depth": 11
+   },
+   {
+    "loop": "xq_sc",
+    "target": 1,
+    "II": 1,
+    "depth": 17
+   },
+   {
+    "loop": "stok_t",
+    "target": 1,
+    "II": 1,
+    "depth": 10
+   },
+   {
+    "loop": "load_dr",
+    "target": 8,
+    "II": 8,
+    "depth": 17
+   },
+   {
+    "loop": "load_xs",
+    "target": 8,
+    "II": 8,
+    "depth": 18
+   },
+   {
+    "loop": "xq_x",
+    "target": 1,
+    "II": 1,
+    "depth": 22
+   },
+   {
+    "loop": "load_srow",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "load_bias",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "store_y",
+    "target": 1,
+    "II": 1,
+    "depth": 9
+   }
+  ],
+  "fmax_mhz": 289.27
+ },
+ "amx_fused_p467_ql2": {
+  "mods": {
+   "amx_top": {
+    "target_ns": 4.67,
+    "est_ns": 3.636,
+    "BRAM_18K": 4,
+    "DSP": 14,
+    "FF": 27263,
+    "LUT": 33456,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_s": {
+    "target_ns": 4.67,
+    "est_ns": 3.636,
+    "BRAM_18K": 4,
+    "DSP": 8,
+    "FF": 17024,
+    "LUT": 20743,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_x": {
+    "target_ns": 4.67,
+    "est_ns": 3.636,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 3105,
+    "LUT": 8502,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_sc": {
+    "target_ns": 4.67,
+    "est_ns": 3.295,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2754,
+    "LUT": 3702,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_am": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2060,
+    "LUT": 1084,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_load_xs": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 920,
+    "LUT": 1426,
+    "URAM": 0
+   },
+   "store_ap_uint_128_s": {
+    "target_ns": 4.67,
+    "est_ns": 3.457,
+    "BRAM_18K": 0,
+    "DSP": 6,
+    "FF": 4075,
+    "LUT": 4512,
+    "URAM": 0
+   },
+   "store_ap_uint_128_Pipeline_store_y": {
+    "target_ns": 4.67,
+    "est_ns": 3.457,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2042,
+    "LUT": 3206,
+    "URAM": 0
+   }
+  },
+  "loops": [
+   {
+    "loop": "fetch",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "xq_am",
+    "target": 1,
+    "II": 1,
+    "depth": 11
+   },
+   {
+    "loop": "xq_sc",
+    "target": 1,
+    "II": 1,
+    "depth": 17
+   },
+   {
+    "loop": "stok_t",
+    "target": 1,
+    "II": 1,
+    "depth": 10
+   },
+   {
+    "loop": "load_dr",
+    "target": 8,
+    "II": 8,
+    "depth": 17
+   },
+   {
+    "loop": "load_xs",
+    "target": 8,
+    "II": 8,
+    "depth": 18
+   },
+   {
+    "loop": "xq_x",
+    "target": 1,
+    "II": 1,
+    "depth": 23
+   },
+   {
+    "loop": "load_srow",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "load_bias",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "store_y",
+    "target": 1,
+    "II": 1,
+    "depth": 9
+   }
+  ],
+  "fmax_mhz": 275.03
+ },
+ "amx_fused_p467_ql2_r2": {
+  "mods": {
+   "amx_top": {
+    "target_ns": 4.67,
+    "est_ns": 3.636,
+    "BRAM_18K": 8,
+    "DSP": 14,
+    "FF": 26079,
+    "LUT": 32959,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_s": {
+    "target_ns": 4.67,
+    "est_ns": 3.636,
+    "BRAM_18K": 8,
+    "DSP": 8,
+    "FF": 15840,
+    "LUT": 20246,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_x": {
+    "target_ns": 4.67,
+    "est_ns": 3.636,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 3170,
+    "LUT": 8565,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_sc": {
+    "target_ns": 4.67,
+    "est_ns": 3.341,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 1505,
+    "LUT": 3034,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_am": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2060,
+    "LUT": 1084,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_load_xs": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 920,
+    "LUT": 1426,
+    "URAM": 0
+   },
+   "store_ap_uint_128_s": {
+    "target_ns": 4.67,
+    "est_ns": 3.457,
+    "BRAM_18K": 0,
+    "DSP": 6,
+    "FF": 4075,
+    "LUT": 4512,
+    "URAM": 0
+   },
+   "store_ap_uint_128_Pipeline_store_y": {
+    "target_ns": 4.67,
+    "est_ns": 3.457,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2042,
+    "LUT": 3206,
+    "URAM": 0
+   }
+  },
+  "loops": [
+   {
+    "loop": "fetch",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "xq_am",
+    "target": 1,
+    "II": 1,
+    "depth": 11
+   },
+   {
+    "loop": "xq_sc",
+    "target": 1,
+    "II": 1,
+    "depth": 6
+   },
+   {
+    "loop": "stok_t",
+    "target": 1,
+    "II": 1,
+    "depth": 10
+   },
+   {
+    "loop": "load_dr",
+    "target": 8,
+    "II": 8,
+    "depth": 17
+   },
+   {
+    "loop": "load_xs",
+    "target": 8,
+    "II": 8,
+    "depth": 18
+   },
+   {
+    "loop": "xq_x",
+    "target": 1,
+    "II": 1,
+    "depth": 23
+   },
+   {
+    "loop": "load_srow",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "load_bias",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "store_y",
+    "target": 1,
+    "II": 1,
+    "depth": 9
+   }
+  ],
+  "fmax_mhz": 275.03
+ },
+ "amx_fused_p467_r1": {
+  "mods": {
+   "amx_top": {
+    "target_ns": 4.67,
+    "est_ns": 3.457,
+    "BRAM_18K": 4,
+    "DSP": 14,
+    "FF": 25960,
+    "LUT": 34580,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_s": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 4,
+    "DSP": 8,
+    "FF": 15721,
+    "LUT": 21867,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_x": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 3526,
+    "LUT": 11549,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_sc": {
+    "target_ns": 4.67,
+    "est_ns": 3.339,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 1062,
+    "LUT": 1779,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_xq_am": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2060,
+    "LUT": 1084,
+    "URAM": 0
+   },
+   "load_io_ap_uint_128_Pipeline_load_xs": {
+    "target_ns": 4.67,
+    "est_ns": 3.409,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 920,
+    "LUT": 1426,
+    "URAM": 0
+   },
+   "store_ap_uint_128_s": {
+    "target_ns": 4.67,
+    "est_ns": 3.457,
+    "BRAM_18K": 0,
+    "DSP": 6,
+    "FF": 4075,
+    "LUT": 4512,
+    "URAM": 0
+   },
+   "store_ap_uint_128_Pipeline_store_y": {
+    "target_ns": 4.67,
+    "est_ns": 3.457,
+    "BRAM_18K": 0,
+    "DSP": 0,
+    "FF": 2042,
+    "LUT": 3206,
+    "URAM": 0
+   }
+  },
+  "loops": [
+   {
+    "loop": "fetch",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "xq_am",
+    "target": 1,
+    "II": 1,
+    "depth": 11
+   },
+   {
+    "loop": "xq_sc",
+    "target": 1,
+    "II": 1,
+    "depth": 6
+   },
+   {
+    "loop": "stok_t",
+    "target": 1,
+    "II": 1,
+    "depth": 10
+   },
+   {
+    "loop": "load_dr",
+    "target": 8,
+    "II": 8,
+    "depth": 17
+   },
+   {
+    "loop": "load_xs",
+    "target": 8,
+    "II": 8,
+    "depth": 18
+   },
+   {
+    "loop": "xq_x",
+    "target": 1,
+    "II": 1,
+    "depth": 22
+   },
+   {
+    "loop": "load_srow",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "load_bias",
+    "target": 1,
+    "II": 1,
+    "depth": 2
+   },
+   {
+    "loop": "store_y",
+    "target": 1,
+    "II": 1,
+    "depth": 9
+   }
+  ],
+  "fmax_mhz": 289.27
+ }
+}

@@ -1,0 +1,1 @@
+fused x_t == control x_t, bitwise, per frame: [True, True, True]
