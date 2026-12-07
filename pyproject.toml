@@ -23,7 +23,9 @@ package = false  # scripts and tools, not an installable package; SmolVLA runs i
 [tool.ruff]
 line-length = 110
 target-version = "py312"
-extend-exclude = ["robot/toolkit"]  # verbatim copy of psamin/roboticsexp so101/
+# Verbatim copies: robot/toolkit of psamin/roboticsexp so101/; fpga/ and media/ of
+# athithan-elamaran1/smolvla-kr260 (the deployed build, kept byte-identical).
+extend-exclude = ["robot/toolkit", "fpga", "media"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
