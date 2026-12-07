@@ -1,0 +1,53 @@
+--- a/fpga/kernels/contract.py
++++ b/fpga/kernels/contract.py
+@@ -242,11 +242,32 @@
+         R, P1 = p[C.P_SEGC], p[C.P_SEGF]
+         if R > N or (R == 0 and P1 != 0) or P1 % C.ALIGN:
+             return C.ME_PARAM
+-        if any(v for i, v in enumerate(p) if i not in (C.P_SEGC, C.P_SEGF)):
++        if any(v for i, v in enumerate(p) if i not in (C.P_SEGC, C.P_SEGF, C.P_SHIFT, C.P_AMX_SG, C.P_XQ)):
++            return C.ME_PARAM
++        # emit_amax: absmax output (producer, P_AMX_SG), X quantized on load (consumer, P_XQ)
++        sg, xq, sh, G = p[C.P_AMX_SG], p[C.P_XQ], _i32(p[C.P_SHIFT]), M // C.ENGINE_LANES
++        if sh < -C.SHIFT_MAX or sh > C.SHIFT_MAX or (xq == 0 and sh != 0):
++            return C.ME_PARAM
++        if xq > C.AMX_PARTS_MAX or sg > G or (sg and R and (sg != G or R % 4)):
++            return C.ME_PARAM
++        if full and sg and (G % sg or G // sg > C.AMX_NS_MAX):  # host only (a divider)
+             return C.ME_PARAM
+         used = {"A", "B", "C", "E", "F"}
+-        if r := _check_slot(S["A"], B, N, 2 * K, 2 * K, False, full):
++        eb = 4 if xq else 2
++        if r := _check_slot(S["A"], B, N, eb * K, eb * K, False, full):
+             return r
++        if sg:  # part p of row t at H + b stride + p pitch + 4 row (R = 0: p = segment, row = t; else t // R, t % R)
++            used.add("H")
++            h = S["H"]
++            rows = min(N, R) if R else N
++            multi = N > R if R else G > sg
++            if not _aligned(h) or (multi and h.pitch < 4 * pad4(rows)):
++                return C.ME_ALIGN
++            if h.addr >= C.ADDR_LIMIT:
++                return C.ME_ADDR
++            parts = (N - 1) // R + 1 if R else G // max(sg, 1)
++            if full and h.addr + (B - 1) * h.stride + (parts - 1) * h.pitch + 4 * pad4(rows) > C.ADDR_LIMIT:
++                return C.ME_ADDR
+         port = (M // C.ENGINE_LANES) * K * 16
+         if not _aligned(S["B"]) or S["B"].pitch < port:
+             return C.ME_ALIGN
+@@ -265,7 +286,14 @@
+                 return r
+         if r := _check_slot(S["E"], B, 1, 4 * M, 0, True, full):
+             return r
+-        if r := _check_slot(S["F"], B, 1, 4 * pad4(N), 0, True, full):
++        if xq:  # xq parts of pad4(N) absmax values: part j at F + b stride + j pitch
++            f = S["F"]
++            if not _aligned(f) or (xq > 1 and f.pitch < 4 * pad4(N)):
++                return C.ME_ALIGN
++            fend = f.addr + (B - 1) * f.stride + (xq - 1) * f.pitch + 4 * pad4(N)
++            if f.addr >= C.ADDR_LIMIT or (full and fend > C.ADDR_LIMIT):
++                return C.ME_ADDR
++        elif r := _check_slot(S["F"], B, 1, 4 * pad4(N), 0, True, full):
+             return r
+         if bias:
+             used.add("G")

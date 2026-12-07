@@ -1,0 +1,181 @@
+--- a/fpga/hls/float_seq.h	2026-11-21 22:25:49.706367100 -0800
++++ b/fpga/hls/float_seq.h	2026-11-21 22:25:49.936131700 -0800
+@@ -12,6 +12,7 @@
+ // Ports: every pointer register is 0 in list mode, so port[addr >> 4] is the byte address of the record.
+ //   hp0..hp3   weight blobs (GEMM), hp0 also the host constants: NORM gamma/beta, the RoPE tables
+ //   io         xmem = every activation read (records, X, scales, rows), ymem = every write
++//   hp1        also the odd 8-word units of the score rows of SOFTMAX records with FLD_HPR set (hp_reads)
+ //   (HLS allows one io-reading process per DATAFLOW region: the GEMM unit's reader also fetches the addend rows)
+ // The C model (host) instantiates the same template with the host word types (fstream::WPort / IoWord, 16-byte
+ // structs); the kernels take their ap_uint<128> view of the same bytes.
+@@ -20,7 +21,7 @@
+ 
+ #include "../kernels/sequencer/seq_core.h"
+ #include "../kernels/quantize/row_unit.h"
+-#include "../kernels/softmax/softmax_core.h"
++#include "../kernels/phaseB/hp_reads/hpr_softmax.h"  // includes softmax_core.h (hp_reads)
+ 
+ namespace fseq {
+ 
+@@ -59,9 +60,10 @@
+     return row_unit(c, hp0, io_rd, io_wr);
+   }
+   template <class WP, class WW>
+-  static uint32_t softmax(const ctr::Cmd& c, const WP*, const WP*, const WP*, const WP*, const WW* io_rd, WW* io_wr) {
++  static uint32_t softmax(const ctr::Cmd& c, const WP*, const WP* hp1, const WP*, const WP*, const WW* io_rd,
++                          WW* io_wr) {
+ #pragma HLS INLINE
+-    return smx::softmax_mode(c, kw(io_rd), kw(io_wr));
++    return hps::softmax_mode_hpr(c, c.hpr, kw(hp1), kw(io_rd), kw(io_wr));  // hp_reads
+   }
+ };
+ 
+--- a/fpga/kernels/contract.h	2026-11-21 22:25:49.709470100 -0800
++++ b/fpga/kernels/contract.h	2026-11-21 22:25:49.773296700 -0800
+@@ -33,8 +33,9 @@
+ constexpr uint32_t NSLOTS = 8;
+ constexpr uint32_t PARAM_BASE = 40;  // p0..p15 = fields 40..55
+ constexpr uint32_t NPARAMS = 16;
+-constexpr uint32_t RSV_BASE = 56;    // fields 56..62: 0
+-constexpr uint32_t NRSV = 7;
++constexpr uint32_t FLD_HPR = 56;     // hp_reads: slot A ports besides io (HPR_*); 0 = io only
++constexpr uint32_t RSV_BASE = 57;    // fields 57..62: 0
++constexpr uint32_t NRSV = 6;
+ constexpr uint32_t CHECK_FIELD = 63;  // CHECK_SEED ^ f0 ^ ... ^ f62
+ constexpr uint32_t REC_MAGIC = 0xC6;  // 0xC5 was the 128-byte draft (fpga/kernels/sequencer): rejected
+ constexpr uint32_t CHECK_SEED = 0x5EC0C6ED;
+@@ -58,6 +59,13 @@
+                                   // QUANT_WT: keys of the V^T blob (its K)
+ constexpr uint32_t P_ACT = 6;     // GEMM (phase B emit_act): activation of the epilogue output, EPI_* (0 = none)
+ 
++// FLD_HPR (phase B, fpga/kernels/phaseB/hp_reads): [3:0] slot A ports read besides io, bit p = hp<p>;
++// [7:4] slot B ports (reserved, 0); [31:8] 0. This build: 0 or HPR_A_HP1 on QUANT_X / QUANT_W / QUANT_WT /
++// COPY / SOFTMAX. 8-word units of slot A alternate: unit 2v over io, 2v + 1 over hp1. The bytes written do
++// not depend on it (a 1.0 bitstream ignores the field: decode never copied it).
++constexpr uint32_t HPR_PORT = 1;
++constexpr uint32_t HPR_A_HP1 = 1 << HPR_PORT;
++
+ // ---------------------------------------------------------------- registers (the shipped s_axi_control map)
+ constexpr uint32_t REG_AP_CTRL = 0x00;
+ constexpr uint32_t REG_GIE = 0x04;
+@@ -190,6 +198,7 @@
+   uint32_t M, K, N, B;  // B >= 1 after decode
+   Slot s[NSLOTS];
+   uint32_t p[NPARAMS];
++  uint32_t hpr;  // FLD_HPR
+ };
+ 
+ static inline uint32_t f2u(float f) {
+@@ -237,6 +246,7 @@
+     f[SLOT_BASE + SLOT_FIELDS * s + 3] = c.s[s].stride;
+   }
+   for (uint32_t i = 0; i < NPARAMS; i++) f[PARAM_BASE + i] = c.p[i];
++  f[FLD_HPR] = c.hpr;
+   f[CHECK_FIELD] = rec_check(f);
+ }
+ 
+@@ -259,6 +269,7 @@
+     c.s[s].stride = f[SLOT_BASE + SLOT_FIELDS * s + 3];
+   }
+   for (uint32_t i = 0; i < NPARAMS; i++) c.p[i] = f[PARAM_BASE + i];
++  c.hpr = f[FLD_HPR];
+   if (!known_op(c.op)) return ST_BAD_OPCODE;
+   // reserved fields travel through validate() as ME_SLOT: decode only reports the record-level faults
+   return ST_END;
+@@ -345,6 +356,8 @@
+     allowed = FLAGS_COPY;
+   }
+   if (c.flags & ~allowed) return ME_FLAGS;
++  if (c.hpr != 0 && !(c.hpr == HPR_A_HP1 && c.op == OP_SOFTMAX))
++    return ME_SLOT;  // hp_reads: only what this build implements (NOP / END: hpr must be 0 too)
+   if (c.op == OP_NOP || c.op == OP_END) {
+     for (uint32_t s = 0; s < NSLOTS; s++)
+       if (!slot_zero(c.s[s])) return ME_SLOT;
+--- a/fpga/kernels/contract.py	2026-11-21 22:25:49.709470100 -0800
++++ b/fpga/kernels/contract.py	2026-11-21 22:25:49.830102700 -0800
+@@ -109,6 +109,7 @@
+     B: int = 1
+     s: dict[str, Slot] = field(default_factory=dict)  # slot letter -> Slot; missing = zero
+     p: dict[int, int] = field(default_factory=dict)  # parameter index -> u32 value; missing = 0
++    hpr: int = 0  # FLD_HPR (hp_reads): 0 or C.HPR_A_HP1
+     note: str = ""  # builder annotation (not encoded)
+ 
+     def slot(self, name: str) -> Slot:
+@@ -130,6 +131,7 @@
+         f[base : base + 4] = [sl.addr & U32, (sl.addr >> 32) & U32, sl.pitch & U32, sl.stride & U32]
+     for i, v in c.p.items():
+         f[C.PARAM_BASE + i] = v & U32
++    f[C.FLD_HPR] = c.hpr & U32
+     x = C.CHECK_SEED
+     for v in f[: C.CHECK_FIELD]:
+         x ^= v
+@@ -163,6 +165,7 @@
+         f[C.FLD_B] or 1,
+         s,
+         {i: f[C.PARAM_BASE + i] for i in range(C.NPARAMS) if f[C.PARAM_BASE + i]},
++        hpr=f[C.FLD_HPR],
+     )
+     if c.op not in C.opnames:
+         return C.ST_BAD_OPCODE, c
+@@ -210,6 +213,10 @@
+     S = {n: c.slot(n) for n in SLOTS}
+     if c.flags & C.F_RETIRED:
+         return C.ME_FLAGS
++    if c.hpr and not (
++        c.hpr == C.HPR_A_HP1 and c.op == C.OP_SOFTMAX
++    ):
++        return C.ME_SLOT
+     allowed = {
+         C.OP_NOP: C.F_YIELD,
+         C.OP_END: C.F_YIELD,
+--- a/fpga/kernels/contract_plan.py	2026-11-21 22:25:49.711024100 -0800
++++ b/fpga/kernels/contract_plan.py	2026-11-21 22:25:49.884878300 -0800
+@@ -86,6 +86,10 @@
+ 
+     def add(self, c: Cmd, note: str) -> None:
+         c.note = f"{self.phase}:{note}"
++        if OPT["hpr"] and (
++            c.op == C.OP_SOFTMAX and c.K % 64 == 0
++        ):
++            c.hpr = C.HPR_A_HP1  # hp_reads: slot A over io + hp1 (fpga/kernels/phaseB/hp_reads)
+         c.tag = len(self.cmds)
+         self.cmds.append(c)
+ 
+@@ -912,6 +916,7 @@
+ OPT = {
+     "nbx": 2,
+     "item_fixed": None,
++    "hpr": False,  # --hpr (hp_reads)
+     "fuse_act": True,
+ }  # --nbx, --item-overhead (engine change E-7: items inside one DATAFLOW run), --unfused-act
+ 
+@@ -1015,9 +1020,11 @@
+     ap.add_argument("--json", type=Path)
+     ap.add_argument("--nbx", type=int, default=2, help="engine blocks per tile (1: no weight re-use)")
+     ap.add_argument("--item-overhead", type=int, help="clocks per extra GEMM item (default: a full call)")
++    ap.add_argument("--hpr", action="store_true", help="FLD_HPR (hp_reads) on QUANT_* (K >= 64) and SOFTMAX")
+     ap.add_argument("--unfused-act", action="store_true", help="GELU / SILU_MUL as row records (contract 1.0)")
+     a = ap.parse_args()
+     OPT["nbx"], OPT["item_fixed"], OPT["fuse_act"] = a.nbx, a.item_overhead, not a.unfused_act
++    OPT["hpr"] = a.hpr
+     P = build(a.base)
+     bad = validate_list(P.cmds)
+     for i, r in bad[:20]:
+--- a/fpga/kernels/sequencer/seq_core.h	2026-11-21 22:25:49.714441900 -0800
++++ b/fpga/kernels/sequencer/seq_core.h	2026-11-21 22:25:49.908341300 -0800
+@@ -208,6 +208,7 @@
+ #pragma HLS UNROLL
+     c.p[i] = fld(rec, PARAM_BASE + i);
+   }
++  c.hpr = fld(rec, FLD_HPR);
+   if (((f0 >> 8) & 0xFF) != REC_MAGIC) return ST_BAD_MAGIC;
+   if ((xsum ^ CHECK_SEED) != 0) return ST_BAD_CHECK;
+   if (fld(rec, FLD_VERSION) != CONTRACT_VERSION) return ST_BAD_VERSION;
+@@ -233,6 +234,7 @@
+     for (uint32_t s = 0; s < ctr::NSLOTS; s++)
+       ok = ok && r.s[s].addr == hw.s[s].addr && r.s[s].pitch == hw.s[s].pitch && r.s[s].stride == hw.s[s].stride;
+     for (uint32_t i = 0; i < ctr::NPARAMS; i++) ok = ok && r.p[i] == hw.p[i];
++    ok = ok && r.hpr == hw.hpr;
+   }
+   ok = ok && hw.tag == f[ctr::FLD_TAG] && hw.op == (f[ctr::FLD_OP] & 0xFF);  // what the status block reports
+   if (!ok) {

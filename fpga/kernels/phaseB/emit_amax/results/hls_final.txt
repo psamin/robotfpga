@@ -1,0 +1,85 @@
+amx_base_p40: Fmax 342.47 MHz (est. 2.92 ns at 4.0 ns); BRAM_18K 0, DSP 16, FF 16409, LUT 17950, URAM 0
+    load_io_ap_uint_128_s                      2.92 ns  BRAM_18K 0  DSP 8  FF 7341  LUT 7424  URAM 0
+    load_io_ap_uint_128_Pipeline_load_xs       2.92 ns  BRAM_18K 0  DSP 0  FF 638  LUT 1413  URAM 0
+    store_ap_uint_128_s                        2.92 ns  BRAM_18K 0  DSP 8  FF 3246  LUT 2513  URAM 0
+    store_ap_uint_128_Pipeline_store_y         2.92 ns  BRAM_18K 0  DSP 0  FF 1323  LUT 1365  URAM 0
+    loops: 9, II != target: none
+    store_y II 8 depth 17
+amx_base_p467: Fmax 293.33 MHz (est. 3.409 ns at 4.67 ns); BRAM_18K 0, DSP 16, FF 15329, LUT 18000, URAM 0
+    load_io_ap_uint_128_s                      3.409 ns  BRAM_18K 0  DSP 8  FF 6841  LUT 7507  URAM 0
+    load_io_ap_uint_128_Pipeline_load_xs       3.409 ns  BRAM_18K 0  DSP 0  FF 664  LUT 1413  URAM 0
+    store_ap_uint_128_s                        3.409 ns  BRAM_18K 0  DSP 8  FF 2666  LUT 2480  URAM 0
+    store_ap_uint_128_Pipeline_store_y         3.409 ns  BRAM_18K 0  DSP 0  FF 743  LUT 1332  URAM 0
+    loops: 9, II != target: none
+    store_y II 8 depth 16
+amx_fused_p40: Fmax 289.27 MHz (est. 3.457 ns at 4.0 ns); BRAM_18K 4, DSP 14, FF 28851, LUT 36528, URAM 0
+    load_io_ap_uint_128_s                      3.241 ns  BRAM_18K 4  DSP 8  FF 18562  LUT 23783  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_x          3.241 ns  BRAM_18K 0  DSP 0  FF 3671  LUT 11549  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_sc         2.912 ns  BRAM_18K 0  DSP 0  FF 2795  LUT 3766  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_am         2.92 ns  BRAM_18K 0  DSP 0  FF 2629  LUT 1086  URAM 0
+    load_io_ap_uint_128_Pipeline_load_xs       2.92 ns  BRAM_18K 0  DSP 0  FF 894  LUT 1426  URAM 0
+    store_ap_uint_128_s                        3.457 ns  BRAM_18K 0  DSP 6  FF 4125  LUT 4544  URAM 0
+    store_ap_uint_128_Pipeline_store_y         3.457 ns  BRAM_18K 0  DSP 0  FF 2092  LUT 3238  URAM 0
+    loops: 10, II != target: none
+    xq_am II 1 depth 13; xq_sc II 1 depth 22; xq_x II 1 depth 22; store_y II 1 depth 9
+amx_fused_p467: Fmax 289.27 MHz (est. 3.457 ns at 4.67 ns); BRAM_18K 4, DSP 14, FF 27652, LUT 36503, URAM 0
+    load_io_ap_uint_128_s                      3.409 ns  BRAM_18K 4  DSP 8  FF 17413  LUT 23790  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_x          3.409 ns  BRAM_18K 0  DSP 0  FF 3526  LUT 11549  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_sc         3.295 ns  BRAM_18K 0  DSP 0  FF 2754  LUT 3702  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_am         3.409 ns  BRAM_18K 0  DSP 0  FF 2060  LUT 1084  URAM 0
+    load_io_ap_uint_128_Pipeline_load_xs       3.409 ns  BRAM_18K 0  DSP 0  FF 920  LUT 1426  URAM 0
+    store_ap_uint_128_s                        3.457 ns  BRAM_18K 0  DSP 6  FF 4075  LUT 4512  URAM 0
+    store_ap_uint_128_Pipeline_store_y         3.457 ns  BRAM_18K 0  DSP 0  FF 2042  LUT 3206  URAM 0
+    loops: 10, II != target: none
+    xq_am II 1 depth 11; xq_sc II 1 depth 17; xq_x II 1 depth 22; store_y II 1 depth 9
+amx_fused_p467_qdsp: Fmax 289.27 MHz (est. 3.457 ns at 4.67 ns); BRAM_18K 4, DSP 26, FF 27395, LUT 30716, URAM 0
+    load_io_ap_uint_128_s                      3.409 ns  BRAM_18K 4  DSP 20  FF 17156  LUT 18003  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_x          3.409 ns  BRAM_18K 0  DSP 12  FF 3269  LUT 5762  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_sc         3.295 ns  BRAM_18K 0  DSP 0  FF 2754  LUT 3702  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_am         3.409 ns  BRAM_18K 0  DSP 0  FF 2060  LUT 1084  URAM 0
+    load_io_ap_uint_128_Pipeline_load_xs       3.409 ns  BRAM_18K 0  DSP 0  FF 920  LUT 1426  URAM 0
+    store_ap_uint_128_s                        3.457 ns  BRAM_18K 0  DSP 6  FF 4075  LUT 4512  URAM 0
+    store_ap_uint_128_Pipeline_store_y         3.457 ns  BRAM_18K 0  DSP 0  FF 2042  LUT 3206  URAM 0
+    loops: 10, II != target: none
+    xq_am II 1 depth 11; xq_sc II 1 depth 17; xq_x II 1 depth 18; store_y II 1 depth 9
+amx_fused_p467_ql2: Fmax 275.03 MHz (est. 3.636 ns at 4.67 ns); BRAM_18K 4, DSP 14, FF 27263, LUT 33456, URAM 0
+    load_io_ap_uint_128_s                      3.636 ns  BRAM_18K 4  DSP 8  FF 17024  LUT 20743  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_x          3.636 ns  BRAM_18K 0  DSP 0  FF 3105  LUT 8502  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_sc         3.295 ns  BRAM_18K 0  DSP 0  FF 2754  LUT 3702  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_am         3.409 ns  BRAM_18K 0  DSP 0  FF 2060  LUT 1084  URAM 0
+    load_io_ap_uint_128_Pipeline_load_xs       3.409 ns  BRAM_18K 0  DSP 0  FF 920  LUT 1426  URAM 0
+    store_ap_uint_128_s                        3.457 ns  BRAM_18K 0  DSP 6  FF 4075  LUT 4512  URAM 0
+    store_ap_uint_128_Pipeline_store_y         3.457 ns  BRAM_18K 0  DSP 0  FF 2042  LUT 3206  URAM 0
+    loops: 10, II != target: none
+    xq_am II 1 depth 11; xq_sc II 1 depth 17; xq_x II 1 depth 23; store_y II 1 depth 9
+amx_fused_p467_ql2_r2: Fmax 275.03 MHz (est. 3.636 ns at 4.67 ns); BRAM_18K 8, DSP 14, FF 26079, LUT 32959, URAM 0
+    load_io_ap_uint_128_s                      3.636 ns  BRAM_18K 8  DSP 8  FF 15840  LUT 20246  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_x          3.636 ns  BRAM_18K 0  DSP 0  FF 3170  LUT 8565  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_sc         3.341 ns  BRAM_18K 0  DSP 0  FF 1505  LUT 3034  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_am         3.409 ns  BRAM_18K 0  DSP 0  FF 2060  LUT 1084  URAM 0
+    load_io_ap_uint_128_Pipeline_load_xs       3.409 ns  BRAM_18K 0  DSP 0  FF 920  LUT 1426  URAM 0
+    store_ap_uint_128_s                        3.457 ns  BRAM_18K 0  DSP 6  FF 4075  LUT 4512  URAM 0
+    store_ap_uint_128_Pipeline_store_y         3.457 ns  BRAM_18K 0  DSP 0  FF 2042  LUT 3206  URAM 0
+    loops: 10, II != target: none
+    xq_am II 1 depth 11; xq_sc II 1 depth 6; xq_x II 1 depth 23; store_y II 1 depth 9
+amx_fused_p467_r1: Fmax 289.27 MHz (est. 3.457 ns at 4.67 ns); BRAM_18K 4, DSP 14, FF 25960, LUT 34580, URAM 0
+    load_io_ap_uint_128_s                      3.409 ns  BRAM_18K 4  DSP 8  FF 15721  LUT 21867  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_x          3.409 ns  BRAM_18K 0  DSP 0  FF 3526  LUT 11549  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_sc         3.339 ns  BRAM_18K 0  DSP 0  FF 1062  LUT 1779  URAM 0
+    load_io_ap_uint_128_Pipeline_xq_am         3.409 ns  BRAM_18K 0  DSP 0  FF 2060  LUT 1084  URAM 0
+    load_io_ap_uint_128_Pipeline_load_xs       3.409 ns  BRAM_18K 0  DSP 0  FF 920  LUT 1426  URAM 0
+    store_ap_uint_128_s                        3.457 ns  BRAM_18K 0  DSP 6  FF 4075  LUT 4512  URAM 0
+    store_ap_uint_128_Pipeline_store_y         3.457 ns  BRAM_18K 0  DSP 0  FF 2042  LUT 3206  URAM 0
+    loops: 10, II != target: none
+    xq_am II 1 depth 11; xq_sc II 1 depth 6; xq_x II 1 depth 22; store_y II 1 depth 9
+
+fused - baseline (amx_top totals):
+  467: BRAM_18K +4, DSP -2, FF +12323, LUT +18503, URAM +0; Fmax 293.33 -> 289.27 MHz
+      load_io_ap_uint_128_s        BRAM_18K +4, DSP +0, FF +10572, LUT +16283, URAM +0
+      store_ap_uint_128_s          BRAM_18K +0, DSP -2, FF +1409, LUT +2032, URAM +0
+  467_ql2: BRAM_18K +4, DSP -2, FF +11934, LUT +15456, URAM +0; Fmax 275.03 MHz
+  467_r1: BRAM_18K +4, DSP -2, FF +10631, LUT +16580, URAM +0; Fmax 289.27 MHz
+  467_ql2_r2: BRAM_18K +8, DSP -2, FF +10750, LUT +14959, URAM +0; Fmax 275.03 MHz
+  40: BRAM_18K +4, DSP -2, FF +12442, LUT +18578, URAM +0; Fmax 342.47 -> 289.27 MHz
+      load_io_ap_uint_128_s        BRAM_18K +4, DSP +0, FF +11221, LUT +16359, URAM +0
+      store_ap_uint_128_s          BRAM_18K +0, DSP -2, FF +879, LUT +2031, URAM +0

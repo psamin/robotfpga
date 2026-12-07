@@ -1,0 +1,12 @@
+--- a/fpga/hls/Makefile
++++ b/fpga/hls/Makefile
+@@ -58,7 +58,8 @@
+ # with the stall paths (FSTREAM_CHAOS=30) and without weight re-use (NBX=1). Three DDR bases. emit_act.h (P_ACT)
+ # needs the Vitis HLS headers (ap_int.h). test-tsim: the same testbench (and emit_act's) on the threaded,
+ # bounded-FIFO model of the DATAFLOW region (tsim/run_tsim.sh: deadlock).
+-GEMM_DEPS := tb_gemm.cpp gemm_contract.h int16_linear.h float_linear.h ../kernels/contract.h 	../kernels/phaseB/emit_act/emit_act.h
++GEMM_DEPS := tb_gemm.cpp gemm_contract.h int16_linear.h float_linear.h ../kernels/contract.h 	../kernels/phaseB/emit_act/emit_act.h \
++	qks_tail.h ../kernels/softmax/softmax_core.h
+ build/tb_gemm: $(GEMM_DEPS)
+ 	@mkdir -p build
+ 	$(CXX) $(CXXFLAGS) $(I16FLAGS) $(SHIM_STATIC) -I$(HLS_INC) -Wno-comment -o $@ tb_gemm.cpp

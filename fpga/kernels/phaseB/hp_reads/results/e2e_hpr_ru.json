@@ -1,0 +1,24 @@
+{
+ "base": "0x800000000",
+ "nsb": 10,
+ "records": 2701,
+ "frames": [
+  {
+   "frame": 0,
+   "c_model_vs_ref_maxabs": 0.0002028346061706543,
+   "golden_vs_ref_maxabs": 0.0002028346061706543,
+   "c_model_vs_golden_chunk_maxabs": 0.0,
+   "commands": 2701,
+   "commands_differing": 0,
+   "first_mismatch": null,
+   "golden_s": 22.4,
+   "c_model_s": 192.2,
+   "decode_mismatches": 0,
+   "nr_leftover": 0,
+   "xt_c_vs_golden_maxabs": 0.0,
+   "xt_bit_equal": true,
+   "wall_s": 224.9
+  }
+ ],
+ "mismatch_log": []
+}

@@ -1,0 +1,36 @@
+--- a/fpga/hls/float_seq.h	2026-11-21 20:45:44.195187300 -0800
++++ b/fpga/hls/float_seq.h	2026-11-21 20:45:44.239677700 -0800
+@@ -3,7 +3,8 @@
+ //   GEMM                          fgemm::gemm_unit (gemm_contract.h: the int16 engine behind the contract record)
+ //   QUANT_X / QUANT_W / QUANT_WT / COPY   qz::row_mode            (fpga/kernels/quantize/quant_mode.h)
+ //   NORM                          nr::norm_mode                    (fpga/kernels/norm_residual/norm_residual.h)
+-//   GELU / SILU_MUL               gs::act_mode                     (fpga/kernels/gelu_silu/gelu_silu.h)
++//   GELU / SILU_MUL               none: phase B emit_act runs them in the GEMM emit (GEMM p6 = P_ACT); a GELU /
++//                                 SILU_MUL record reaches qz::row_mode, which returns ME_DIMS (nothing touched)
+ //   ROPE                          rope::rope_mode                  (fpga/kernels/rope/rope_mode.h)
+ //   SOFTMAX                       smx::softmax_mode                (fpga/kernels/softmax/softmax_core.h)
+ // Every mode function has exactly one call site (below) and is INLINE off: one hardware instance each. The row ops
+@@ -22,7 +23,6 @@
+ #include "../kernels/sequencer/seq_core.h"
+ #include "../kernels/quantize/quant_mode.h"
+ #include "../kernels/norm_residual/norm_residual.h"
+-#include "../kernels/gelu_silu/gelu_silu.h"
+ #include "../kernels/rope/rope_mode.h"
+ #include "../kernels/softmax/softmax_core.h"
+ 
+@@ -52,14 +52,10 @@
+     case ctr::OP_NORM:
+       r = nr::norm_mode(c, kw(hp0), kw(io_rd), kw(io_wr));
+       break;
+-    case ctr::OP_GELU:
+-    case ctr::OP_SILU_MUL:
+-      r = gs::act_mode(c, kw(io_rd), kw(io_wr));
+-      break;
+     case ctr::OP_ROPE:
+       r = rope::rope_mode(c, kw(hp0), kw(io_rd), kw(io_wr));
+       break;
+-    default:  // QUANT_X, QUANT_W, QUANT_WT, COPY
++    default:  // QUANT_X, QUANT_W, QUANT_WT, COPY (GELU / SILU_MUL: ME_DIMS, see above)
+       r = qz::row_mode(c, kw(io_rd), kw(io_wr));
+       break;
+   }

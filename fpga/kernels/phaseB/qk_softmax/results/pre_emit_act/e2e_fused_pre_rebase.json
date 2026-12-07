@@ -1,0 +1,56 @@
+{
+ "base": "0x800000000",
+ "nsb": 10,
+ "records": 2514,
+ "frames": [
+  {
+   "frame": 0,
+   "c_model_vs_ref_maxabs": 0.0002028346061706543,
+   "golden_vs_ref_maxabs": 0.0002028346061706543,
+   "c_model_vs_golden_chunk_maxabs": 0.0,
+   "commands": 2514,
+   "commands_differing": 0,
+   "first_mismatch": null,
+   "golden_s": 19.5,
+   "c_model_s": 151.5,
+   "decode_mismatches": 0,
+   "nr_leftover": 0,
+   "xt_c_vs_golden_maxabs": 0.0,
+   "xt_bit_equal": true,
+   "wall_s": 182.4
+  },
+  {
+   "frame": 3563,
+   "c_model_vs_ref_maxabs": 0.00021144747734069824,
+   "golden_vs_ref_maxabs": 0.00021144747734069824,
+   "c_model_vs_golden_chunk_maxabs": 0.0,
+   "commands": 2514,
+   "commands_differing": 0,
+   "first_mismatch": null,
+   "golden_s": 19.6,
+   "c_model_s": 156.4,
+   "decode_mismatches": 0,
+   "nr_leftover": 0,
+   "xt_c_vs_golden_maxabs": 0.0,
+   "xt_bit_equal": true,
+   "wall_s": 185.8
+  },
+  {
+   "frame": 7489,
+   "c_model_vs_ref_maxabs": 0.0001112222671508789,
+   "golden_vs_ref_maxabs": 0.0001112222671508789,
+   "c_model_vs_golden_chunk_maxabs": 0.0,
+   "commands": 2514,
+   "commands_differing": 0,
+   "first_mismatch": null,
+   "golden_s": 30.5,
+   "c_model_s": 223.7,
+   "decode_mismatches": 0,
+   "nr_leftover": 0,
+   "xt_c_vs_golden_maxabs": 0.0,
+   "xt_bit_equal": true,
+   "wall_s": 266.8
+  }
+ ],
+ "mismatch_log": []
+}

@@ -1,0 +1,3 @@
+ee5e4ff01866125cfb5bae7e9caa181bbf5d1b390640af9dbd410ea53850644f *emit_amax.h
+c6626dea24371fcac378f93f69f19d9d86be60bce34a2d456a850cadc4c6fb8e *patched/hls/gemm_contract.h
+b59dce42f8f0331d4fc5bf745491d6ffce7b7f8e04bcf17694c68746bbbc34f6 *patched/kernels/contract.h

@@ -1,0 +1,518 @@
+[
+ {
+  "mhz": 214.2857,
+  "project_norm_rope": false,
+  "F_contract_s": 0.8238930677061086,
+  "F_after_s": 0.7625595116172047,
+  "T_contract_s": 0.8838930677061085,
+  "T_after_s": 0.8225595116172046,
+  "saved_ms": 61.33355608890388,
+  "saved_clocks": 13142904.00000003,
+  "margin_1_in_flight_after_s": -0.01181902323440931,
+  "margin_2_in_flight_after_s": 0.04818097676559052,
+  "by_op": {
+   "QUANT_X": {
+    "cmds": 433,
+    "fused_cmds": 433,
+    "contract_ms": 67.73099651539977,
+    "after_ms": 34.91794366119625,
+    "saved_ms": 32.81305285420353,
+    "cmodel_off_ms": 67.74966318331089,
+    "cmodel_on_ms": 34.93661032910736
+   },
+   "SOFTMAX": {
+    "cmds": 187,
+    "fused_cmds": 187,
+    "contract_ms": 39.90353999356933,
+    "after_ms": 21.50149076676605,
+    "saved_ms": 18.402049226803282,
+    "cmodel_off_ms": 39.90353999356933,
+    "cmodel_on_ms": 21.50149076676605
+   },
+   "NORM": {
+    "cmds": 386,
+    "fused_cmds": 0,
+    "contract_ms": 28.44410056294004,
+    "after_ms": 28.44410056294004,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_WT": {
+    "cmds": 115,
+    "fused_cmds": 115,
+    "contract_ms": 15.564361037624069,
+    "after_ms": 8.179603211973548,
+    "saved_ms": 7.384757825650522,
+    "cmodel_off_ms": 15.513550367570025,
+    "cmodel_on_ms": 8.128792541919504
+   },
+   "ROPE": {
+    "cmds": 271,
+    "fused_cmds": 0,
+    "contract_ms": 12.871800358120025,
+    "after_ms": 12.871800358120025,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_W": {
+    "cmds": 27,
+    "fused_cmds": 27,
+    "contract_ms": 6.007718900514593,
+    "after_ms": 3.2740227182681814,
+    "saved_ms": 2.7336961822464123,
+    "cmodel_off_ms": 5.952856396857094,
+    "cmodel_on_ms": 3.2191602146106812
+   },
+   "COPY": {
+    "cmds": 5,
+    "fused_cmds": 5,
+    "contract_ms": 0.4958613663907578,
+    "after_ms": 0.4958613663907578,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": 0.4958613663907578,
+    "cmodel_on_ms": 0.4958613663907578
+   },
+   "END": {
+    "cmds": 1,
+    "fused_cmds": 0,
+    "contract_ms": 0.0003733333582222239,
+    "after_ms": 0.0003733333582222239,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   }
+  }
+ },
+ {
+  "mhz": 214.2857,
+  "project_norm_rope": true,
+  "F_contract_s": 0.8238930677061086,
+  "F_after_s": 0.7438838790388292,
+  "T_contract_s": 0.8838930677061085,
+  "T_after_s": 0.8038838790388292,
+  "saved_ms": 80.00918866727939,
+  "saved_clocks": 17144825.00000003,
+  "margin_1_in_flight_after_s": 0.025532241922341603,
+  "margin_2_in_flight_after_s": 0.08553224192234143,
+  "by_op": {
+   "QUANT_X": {
+    "cmds": 433,
+    "fused_cmds": 433,
+    "contract_ms": 67.73099651539977,
+    "after_ms": 34.91794366119625,
+    "saved_ms": 32.81305285420353,
+    "cmodel_off_ms": 67.74966318331089,
+    "cmodel_on_ms": 34.93661032910736
+   },
+   "SOFTMAX": {
+    "cmds": 187,
+    "fused_cmds": 187,
+    "contract_ms": 39.90353999356933,
+    "after_ms": 21.50149076676605,
+    "saved_ms": 18.402049226803282,
+    "cmodel_off_ms": 39.90353999356933,
+    "cmodel_on_ms": 21.50149076676605
+   },
+   "NORM": {
+    "cmds": 386,
+    "fused_cmds": 385,
+    "contract_ms": 28.44410056294004,
+    "after_ms": 15.263089184205946,
+    "saved_ms": 13.181011378734093,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_WT": {
+    "cmds": 115,
+    "fused_cmds": 115,
+    "contract_ms": 15.564361037624069,
+    "after_ms": 8.179603211973548,
+    "saved_ms": 7.384757825650522,
+    "cmodel_off_ms": 15.513550367570025,
+    "cmodel_on_ms": 8.128792541919504
+   },
+   "ROPE": {
+    "cmds": 271,
+    "fused_cmds": 263,
+    "contract_ms": 12.871800358120025,
+    "after_ms": 7.377179158478611,
+    "saved_ms": 5.494621199641413,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_W": {
+    "cmds": 27,
+    "fused_cmds": 27,
+    "contract_ms": 6.007718900514593,
+    "after_ms": 3.2740227182681814,
+    "saved_ms": 2.7336961822464123,
+    "cmodel_off_ms": 5.952856396857094,
+    "cmodel_on_ms": 3.2191602146106812
+   },
+   "COPY": {
+    "cmds": 5,
+    "fused_cmds": 5,
+    "contract_ms": 0.4958613663907578,
+    "after_ms": 0.4958613663907578,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": 0.4958613663907578,
+    "cmodel_on_ms": 0.4958613663907578
+   },
+   "END": {
+    "cmds": 1,
+    "fused_cmds": 0,
+    "contract_ms": 0.0003733333582222239,
+    "after_ms": 0.0003733333582222239,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   }
+  }
+ },
+ {
+  "mhz": 250.0,
+  "project_norm_rope": false,
+  "F_contract_s": 0.706438517142857,
+  "F_after_s": 0.6538669011428572,
+  "T_contract_s": 0.7664385171428569,
+  "T_after_s": 0.7138669011428571,
+  "saved_ms": 52.57161599999988,
+  "saved_clocks": 13142903.99999997,
+  "margin_1_in_flight_after_s": 0.20556619771428575,
+  "margin_2_in_flight_after_s": 0.2655661977142856,
+  "by_op": {
+   "QUANT_X": {
+    "cmds": 433,
+    "fused_cmds": 433,
+    "contract_ms": 58.055136,
+    "after_ms": 29.929664,
+    "saved_ms": 28.125472,
+    "cmodel_off_ms": 58.071135999999996,
+    "cmodel_on_ms": 29.945663999999997
+   },
+   "SOFTMAX": {
+    "cmds": 187,
+    "fused_cmds": 187,
+    "contract_ms": 34.203032,
+    "after_ms": 18.429848,
+    "saved_ms": 15.773183999999999,
+    "cmodel_off_ms": 34.203032,
+    "cmodel_on_ms": 18.429848
+   },
+   "NORM": {
+    "cmds": 386,
+    "fused_cmds": 0,
+    "contract_ms": 24.380656,
+    "after_ms": 24.380656,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_WT": {
+    "cmds": 115,
+    "fused_cmds": 115,
+    "contract_ms": 13.340879999999999,
+    "after_ms": 7.011088,
+    "saved_ms": 6.329791999999999,
+    "cmodel_off_ms": 13.297328,
+    "cmodel_on_ms": 6.967536
+   },
+   "ROPE": {
+    "cmds": 271,
+    "fused_cmds": 0,
+    "contract_ms": 11.032971,
+    "after_ms": 11.032971,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_W": {
+    "cmds": 27,
+    "fused_cmds": 27,
+    "contract_ms": 5.1494729999999995,
+    "after_ms": 2.806305,
+    "saved_ms": 2.343168,
+    "cmodel_off_ms": 5.102448,
+    "cmodel_on_ms": 2.75928
+   },
+   "COPY": {
+    "cmds": 5,
+    "fused_cmds": 5,
+    "contract_ms": 0.42502399999999996,
+    "after_ms": 0.42502399999999996,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": 0.42502399999999996,
+    "cmodel_on_ms": 0.42502399999999996
+   },
+   "END": {
+    "cmds": 1,
+    "fused_cmds": 0,
+    "contract_ms": 0.00031999999999999997,
+    "after_ms": 0.00031999999999999997,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   }
+  }
+ },
+ {
+  "mhz": 250.0,
+  "project_norm_rope": true,
+  "F_contract_s": 0.706438517142857,
+  "F_after_s": 0.6378592171428571,
+  "T_contract_s": 0.7664385171428569,
+  "T_after_s": 0.697859217142857,
+  "saved_ms": 68.57929999999988,
+  "saved_clocks": 17144824.99999997,
+  "margin_1_in_flight_after_s": 0.2375815657142859,
+  "margin_2_in_flight_after_s": 0.29758156571428573,
+  "by_op": {
+   "QUANT_X": {
+    "cmds": 433,
+    "fused_cmds": 433,
+    "contract_ms": 58.055136,
+    "after_ms": 29.929664,
+    "saved_ms": 28.125472,
+    "cmodel_off_ms": 58.071135999999996,
+    "cmodel_on_ms": 29.945663999999997
+   },
+   "SOFTMAX": {
+    "cmds": 187,
+    "fused_cmds": 187,
+    "contract_ms": 34.203032,
+    "after_ms": 18.429848,
+    "saved_ms": 15.773183999999999,
+    "cmodel_off_ms": 34.203032,
+    "cmodel_on_ms": 18.429848
+   },
+   "NORM": {
+    "cmds": 386,
+    "fused_cmds": 385,
+    "contract_ms": 24.380656,
+    "after_ms": 13.082647,
+    "saved_ms": 11.298008999999999,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_WT": {
+    "cmds": 115,
+    "fused_cmds": 115,
+    "contract_ms": 13.340879999999999,
+    "after_ms": 7.011088,
+    "saved_ms": 6.329791999999999,
+    "cmodel_off_ms": 13.297328,
+    "cmodel_on_ms": 6.967536
+   },
+   "ROPE": {
+    "cmds": 271,
+    "fused_cmds": 263,
+    "contract_ms": 11.032971,
+    "after_ms": 6.323296,
+    "saved_ms": 4.709675,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_W": {
+    "cmds": 27,
+    "fused_cmds": 27,
+    "contract_ms": 5.1494729999999995,
+    "after_ms": 2.806305,
+    "saved_ms": 2.343168,
+    "cmodel_off_ms": 5.102448,
+    "cmodel_on_ms": 2.75928
+   },
+   "COPY": {
+    "cmds": 5,
+    "fused_cmds": 5,
+    "contract_ms": 0.42502399999999996,
+    "after_ms": 0.42502399999999996,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": 0.42502399999999996,
+    "cmodel_on_ms": 0.42502399999999996
+   },
+   "END": {
+    "cmds": 1,
+    "fused_cmds": 0,
+    "contract_ms": 0.00031999999999999997,
+    "after_ms": 0.00031999999999999997,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   }
+  }
+ },
+ {
+  "mhz": 200.0,
+  "project_norm_rope": false,
+  "F_contract_s": 0.8827299750000001,
+  "F_after_s": 0.8170154550000001,
+  "T_contract_s": 0.942729975,
+  "T_after_s": 0.877015455,
+  "saved_ms": 65.71452000000001,
+  "saved_clocks": 13142904.0,
+  "margin_1_in_flight_after_s": -0.12073091000000002,
+  "margin_2_in_flight_after_s": -0.06073091000000019,
+  "by_op": {
+   "QUANT_X": {
+    "cmds": 433,
+    "fused_cmds": 433,
+    "contract_ms": 72.56892,
+    "after_ms": 37.41208,
+    "saved_ms": 35.15684,
+    "cmodel_off_ms": 72.58892,
+    "cmodel_on_ms": 37.432080000000006
+   },
+   "SOFTMAX": {
+    "cmds": 187,
+    "fused_cmds": 187,
+    "contract_ms": 42.75379,
+    "after_ms": 23.03731,
+    "saved_ms": 19.71648,
+    "cmodel_off_ms": 42.75379,
+    "cmodel_on_ms": 23.03731
+   },
+   "NORM": {
+    "cmds": 386,
+    "fused_cmds": 0,
+    "contract_ms": 30.475820000000002,
+    "after_ms": 30.475820000000002,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_WT": {
+    "cmds": 115,
+    "fused_cmds": 115,
+    "contract_ms": 16.6761,
+    "after_ms": 8.763860000000001,
+    "saved_ms": 7.912240000000001,
+    "cmodel_off_ms": 16.621660000000002,
+    "cmodel_on_ms": 8.709420000000001
+   },
+   "ROPE": {
+    "cmds": 271,
+    "fused_cmds": 0,
+    "contract_ms": 13.79121375,
+    "after_ms": 13.79121375,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_W": {
+    "cmds": 27,
+    "fused_cmds": 27,
+    "contract_ms": 6.4368412500000005,
+    "after_ms": 3.5078812500000005,
+    "saved_ms": 2.9289600000000005,
+    "cmodel_off_ms": 6.3780600000000005,
+    "cmodel_on_ms": 3.4491000000000005
+   },
+   "COPY": {
+    "cmds": 5,
+    "fused_cmds": 5,
+    "contract_ms": 0.5312800000000001,
+    "after_ms": 0.5312800000000001,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": 0.5312800000000001,
+    "cmodel_on_ms": 0.5312800000000001
+   },
+   "END": {
+    "cmds": 1,
+    "fused_cmds": 0,
+    "contract_ms": 0.0004,
+    "after_ms": 0.0004,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   }
+  }
+ },
+ {
+  "mhz": 200.0,
+  "project_norm_rope": true,
+  "F_contract_s": 0.8827299750000001,
+  "F_after_s": 0.79700585,
+  "T_contract_s": 0.942729975,
+  "T_after_s": 0.85700585,
+  "saved_ms": 85.724125,
+  "saved_clocks": 17144825.0,
+  "margin_1_in_flight_after_s": -0.08071169999999994,
+  "margin_2_in_flight_after_s": -0.02071170000000011,
+  "by_op": {
+   "QUANT_X": {
+    "cmds": 433,
+    "fused_cmds": 433,
+    "contract_ms": 72.56892,
+    "after_ms": 37.41208,
+    "saved_ms": 35.15684,
+    "cmodel_off_ms": 72.58892,
+    "cmodel_on_ms": 37.432080000000006
+   },
+   "SOFTMAX": {
+    "cmds": 187,
+    "fused_cmds": 187,
+    "contract_ms": 42.75379,
+    "after_ms": 23.03731,
+    "saved_ms": 19.71648,
+    "cmodel_off_ms": 42.75379,
+    "cmodel_on_ms": 23.03731
+   },
+   "NORM": {
+    "cmds": 386,
+    "fused_cmds": 385,
+    "contract_ms": 30.475820000000002,
+    "after_ms": 16.35330875,
+    "saved_ms": 14.12251125,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_WT": {
+    "cmds": 115,
+    "fused_cmds": 115,
+    "contract_ms": 16.6761,
+    "after_ms": 8.763860000000001,
+    "saved_ms": 7.912240000000001,
+    "cmodel_off_ms": 16.621660000000002,
+    "cmodel_on_ms": 8.709420000000001
+   },
+   "ROPE": {
+    "cmds": 271,
+    "fused_cmds": 263,
+    "contract_ms": 13.79121375,
+    "after_ms": 7.904120000000001,
+    "saved_ms": 5.887093750000001,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   },
+   "QUANT_W": {
+    "cmds": 27,
+    "fused_cmds": 27,
+    "contract_ms": 6.4368412500000005,
+    "after_ms": 3.5078812500000005,
+    "saved_ms": 2.9289600000000005,
+    "cmodel_off_ms": 6.3780600000000005,
+    "cmodel_on_ms": 3.4491000000000005
+   },
+   "COPY": {
+    "cmds": 5,
+    "fused_cmds": 5,
+    "contract_ms": 0.5312800000000001,
+    "after_ms": 0.5312800000000001,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": 0.5312800000000001,
+    "cmodel_on_ms": 0.5312800000000001
+   },
+   "END": {
+    "cmds": 1,
+    "fused_cmds": 0,
+    "contract_ms": 0.0004,
+    "after_ms": 0.0004,
+    "saved_ms": 0.0,
+    "cmodel_off_ms": null,
+    "cmodel_on_ms": null
+   }
+  }
+ }
+]

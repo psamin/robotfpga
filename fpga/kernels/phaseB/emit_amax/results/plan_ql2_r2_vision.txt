@@ -1,0 +1,40 @@
+patched contract.py: 0 records disagree with validate_amax on the fused list, 0 of the 2701 unfused 1.0 records rejected
+-12392 list: 2701 records -> 2689 (24 QUANT_X fused away of 236; vision Q.K^T split per image: +12); 0 invalid (validate), 0 (validate_hw)
+
+@ 214.3 MHz, DDR 14 GB/s, AMX_QL 2: F 0.8448 -> 0.8382 s (-6.56 ms, -1.406 M clocks); DDR 4.365 -> 4.329 GB (-36.3 MB); T 0.905 -> 0.898 s; margin 1 in flight -0.176 -> -0.163 s, 2 in flight -0.116 -> -0.103 s
+| mode | records before | ms before | records after | ms after | GB before | GB after |
+|---|---|---|---|---|---|---|
+| GEMM | 810 | 569.52 | 810 | 571.02 | 3.125 | 3.136 |
+| GEMM.attn | 466 | 83.12 | 478 | 86.36 | 0.341 | 0.351 |
+| SILU_MUL | 185 | 43.32 | 185 | 43.32 | 0.183 | 0.183 |
+| SOFTMAX | 187 | 39.90 | 187 | 39.90 | 0.189 | 0.189 |
+| NORM | 386 | 28.44 | 386 | 28.44 | 0.139 | 0.139 |
+| QUANT_X | 236 | 23.37 | 212 | 12.07 | 0.115 | 0.058 |
+| GELU | 12 | 22.17 | 12 | 22.17 | 0.113 | 0.113 |
+| QUANT_WT | 115 | 15.56 | 115 | 15.56 | 0.064 | 0.064 |
+| ROPE | 271 | 12.87 | 271 | 12.87 | 0.061 | 0.061 |
+| QUANT_W | 27 | 6.01 | 27 | 6.01 | 0.030 | 0.030 |
+| COPY | 5 | 0.50 | 5 | 0.50 | 0.003 | 0.003 |
+| END | 1 | 0.00 | 1 | 0.00 | 0.000 | 0.000 |
+
+@ 250.0 MHz, DDR 14 GB/s, AMX_QL 2: F 0.7243 -> 0.7187 s (-5.62 ms, -1.406 M clocks); DDR 4.365 -> 4.329 GB (-36.3 MB); T 0.784 -> 0.779 s; margin 1 in flight +0.065 -> +0.076 s, 2 in flight +0.125 -> +0.136 s
+| mode | records before | ms before | records after | ms after | GB before | GB after |
+|---|---|---|---|---|---|---|
+| GEMM | 810 | 488.41 | 810 | 489.69 | 3.125 | 3.136 |
+| GEMM.attn | 466 | 71.24 | 478 | 74.02 | 0.341 | 0.351 |
+| SILU_MUL | 185 | 37.13 | 185 | 37.13 | 0.183 | 0.183 |
+| SOFTMAX | 187 | 34.20 | 187 | 34.20 | 0.189 | 0.189 |
+| NORM | 386 | 24.38 | 386 | 24.38 | 0.139 | 0.139 |
+| QUANT_X | 236 | 20.03 | 212 | 10.35 | 0.115 | 0.058 |
+| GELU | 12 | 19.00 | 12 | 19.00 | 0.113 | 0.113 |
+| QUANT_WT | 115 | 13.34 | 115 | 13.34 | 0.064 | 0.064 |
+| ROPE | 271 | 11.03 | 271 | 11.03 | 0.061 | 0.061 |
+| QUANT_W | 27 | 5.15 | 27 | 5.15 | 0.030 | 0.030 |
+| COPY | 5 | 0.43 | 5 | 0.43 | 0.003 | 0.003 |
+| END | 1 | 0.00 | 1 | 0.00 | 0.000 | 0.000 |
+
+per site @ 214.3 MHz, AMX_QL 2 (all GEMMs together: +4.74 ms)
+| site | QUANT_X removed | their ms | their DDR MB | producer + consumer GEMMs: ms | MB | net ms saved | net MB saved |
+|---|---|---|---|---|---|---|---|
+| vision Q | 12 | 5.65 | 28.6 | +3.22 | +10.6 | 2.43 | 18.0 |
+| vision o.in | 12 | 5.65 | 28.3 | +1.52 | +10.0 | 4.13 | 18.3 |
